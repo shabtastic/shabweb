@@ -61,6 +61,15 @@ function cleanLatex(str) {
     .trim();
 }
 
+// Titles and venues are displayed, so TeX dash ligatures become real dashes.
+// Kept out of cleanLatex(), which also cleans URLs and DOIs, where "--" is
+// literal.
+function cleanDisplayText(str) {
+  return cleanLatex(str)
+    .replace(/---/g, '—')
+    .replace(/--/g, '–');
+}
+
 // ── BibTeX parser ───────────────────────────────────────────────────────────
 
 function parseBibFile(filePath) {
@@ -361,10 +370,10 @@ function main() {
 
       const pub = {
         id: citeKey,
-        title: cleanLatex(fields.title),
+        title: cleanDisplayText(fields.title),
         authors: formatAuthorsForDisplay(authors),
         year,
-        venue: cleanLatex(getVenue(fields, entryType, pubType)),
+        venue: cleanDisplayText(getVenue(fields, entryType, pubType)),
         doi: doi && !doi.startsWith('10.48550/arXiv.') ? doi : undefined,
         arxivId: arxivId || undefined,
         url: getBestUrl(fields),

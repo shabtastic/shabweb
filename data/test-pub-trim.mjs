@@ -10,7 +10,7 @@
 // error, no console warning, just one fewer row.
 //
 // So the cases that would actually matter to a reader are asserted here
-// against the real data/publications.json. Two are hard requirements Shabnam
+// against the real data/publications.json. One is a hard requirement Shabnam
 // stated explicitly; the rest guard the rule's edges.
 //
 // The rule itself is extracted from cv.html between marker comments rather
@@ -67,7 +67,7 @@ for (const b of BUCKETS) {
 const allShown = Object.values(shown).flat();
 const has = (id) => allShown.some(p => p.id === id);
 
-// ── The two papers that must not disappear ────────────────────────────────
+// ── The paper that must not disappear ────────────────────────────────
 
 // Knutson2024brain is Shabnam's explicit "must always show" — it anchors the
 // neuroforecasting line. An earlier design that stopped as soon as it had N
@@ -75,30 +75,23 @@ const has = (id) => allShown.some(p => p.id === id);
 check('Knutson2024brain is shown', has('Knutson2024brain'),
   `preprints shown: ${shown['pub-list-preprints'].map(p => p.year + ' ' + p.id).join(', ')}`);
 
-// Nandy2024semantic carries a Best Paper Award. At the previous 5-year/8-entry
-// setting it fell one slot outside the cap, so the page showed an Honorable
-// Mention while hiding an outright win.
-check('the Best Paper Award paper is shown', has('Nandy2024semantic'),
-  `proceedings shown: ${shown['pub-list-proceedings'].map(p => p.year + ' ' + p.id).join(', ')}`);
-
-// Any award is a reason a paper matters more than its date suggests, so the
-// rule shouldn't quietly drop one. This will fail if a future sync pushes an
-// awarded paper out — at which point it's a judgement call, not a bug, but it
-// should be a deliberate one.
-{
-  const awarded = selected.filter(p => p.addendum);
-  const dropped = awarded.filter(p => !has(p.id));
-  check('no awarded paper is silently dropped', dropped.length === 0,
-    dropped.map(p => `${p.year} ${p.id} (${p.addendum})`).join('; '));
-}
+// Awards deliberately get no such guarantee (Shabnam's call, 2026-12-22): the
+// list is recency only, so an awarded paper may age off like any other.
 
 // ── The rule's edges ──────────────────────────────────────────────────────
 
-check('both bounds are actually applied', (() => {
-  const pre = selected.filter(p => p.pubType === 'preprint');
-  const out = trimForDisplay(pre);
-  return out.length <= MAX_ENTRIES && out.length < pre.length;
-})(), `WINDOW_YEARS=${WINDOW_YEARS}, MAX_ENTRIES=${MAX_ENTRIES}`);
+// Synthetic entries, so this doesn't depend on how many papers a subsection
+// happens to hold after a given sync.
+{
+  const thisYear = new Date().getFullYear();
+  const recent = Array.from({ length: MAX_ENTRIES + 3 }, (_, i) => ({ id: `r${i}`, year: thisYear }));
+  check('the cap is applied', trimForDisplay(recent).length === MAX_ENTRIES);
+
+  const oldestKept = { id: 'edge', year: thisYear - WINDOW_YEARS + 1 };
+  const tooOld = { id: 'old', year: thisYear - WINDOW_YEARS };
+  const out = trimForDisplay([recent[0], oldestKept, tooOld]).map(p => p.id);
+  check('the window is applied', out.join() === 'r0,edge', `kept: ${out.join()}`);
+}
 
 check('empty input returns empty, does not throw',
   trimForDisplay([]).length === 0);

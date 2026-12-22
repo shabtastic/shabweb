@@ -450,13 +450,12 @@ footer { position: relative; z-index: 10; }
       // Both are needed, and they do different jobs. The window alone left a
       // decade-old poster tail when presentations were still shown here; the
       // cap alone let the page grow without limit as new work accumulated.
-      // Today the cap binds Preprints and Proceedings; the window is what
+      // Today the cap binds Proceedings only; the window is what
       // keeps Journals from collapsing to the single 2026 paper.
       //
-      // The numbers are deliberate and load-bearing, not defaults. At 5/8 the
-      // 2024 Best Paper Award in Proceedings fell one slot outside the cap, so
-      // the page showed an Honorable Mention while hiding an outright win.
-      // Widening to 6 years also restores the two 2021 journal papers. Changing
+      // The numbers are deliberate, not defaults: 6 years keeps the two 2021
+      // journal papers. Recency alone decides what shows. Awards get no
+      // special treatment, so an awarded paper can age off. Changing
       // either number can silently evict a paper — data/test-pub-trim.mjs
       // asserts the cases that matter, so run it if you touch these.
       const WINDOW_YEARS = 6;

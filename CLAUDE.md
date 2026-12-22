@@ -269,11 +269,12 @@ it from cv.tex.
 `MAX_ENTRIES = 9` per subsection, whichever binds first; the two "View full CV"
 links carry the complete record. So a paper can be in `publications.json`,
 tagged `selected`, and still not appear. **If a paper "disappears" from the
-page, check this rule before suspecting the bib sync.** Both numbers are
-load-bearing: at 5/8 a Best Paper Award fell one slot outside the cap while an
-Honorable Mention stayed, and the window is what keeps Journals from collapsing
-to a single 2026 entry. Run `node data/test-pub-trim.mjs` (10 plain-assert
-checks, no runner) if you touch either — it extracts the rule from cv.html
+page, check this rule before suspecting the bib sync.** Recency
+alone decides: **awards get no special treatment** (Shabnam's call, 2026-12-22,
+after the Nandy 2024 Best Paper aged off), so don't pin awarded papers or raise
+the cap to keep one. The window is what keeps Journals from collapsing to a
+single 2026 entry. Run `node data/test-pub-trim.mjs` (9 plain-assert checks, no
+runner) if you touch either number — it extracts the rule from cv.html
 between `PUB-TRIM` / `BUCKETS` marker comments, so keep those intact.
 
 ## CTA / link contrast

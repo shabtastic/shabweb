@@ -39,6 +39,44 @@
     ],
     "papers": [
       {
+        "id": "kim2026personagrambridgingpersonasproduct",
+        "title": "Personagram: Bridging personas and product design for creative ideation with multimodal LLMs",
+        "year": 2027,
+        "venue": "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI '27)",
+        "arxivId": "2602.06197",
+        "url": "https://arxiv.org/abs/2602.06197",
+        "abstractOnly": false,
+        "pubType": "conf-full",
+        "authorPosition": "middle",
+        "paperWeight": 0.2,
+        "extraction_source": "full-text",
+        "added": "2026-05-27T04:14:30.163Z",
+        "nodes_contributed": [
+          "persona_design",
+          "ai_persona_gen",
+          "design_speculation",
+          "user_need_inference",
+          "feature_extraction",
+          "census_grounding",
+          "ideation_workflow",
+          "persona_exploration",
+          "multimodal_llm_ideation"
+        ]
+      },
+      {
+        "id": "Mohan2026learning",
+        "title": "Learning heterogeneous preferences",
+        "year": 2027,
+        "venue": "Human-AI Collaboration: Partnership, Complementarity and Shared Agency Workshop at AAAI 2027",
+        "arxivId": "2609.17847",
+        "url": "https://arxiv.org/abs/2609.17847",
+        "pubType": "conf-workshop",
+        "authorPosition": "middle",
+        "paperWeight": 0.2,
+        "nodes_contributed": [],
+        "added": "2026-09-21T12:52:48.697Z"
+      },
+      {
         "id": "paredes2026unstuck",
         "title": "Unstuck - Ubiquitous just-in-time interventions to unleash creativity and sustain wellbeing of creative professionals",
         "year": 2026,
@@ -132,44 +170,6 @@
         "added": "2026-09-21T12:52:48.696Z"
       },
       {
-        "id": "Mohan2026learning",
-        "title": "Learning heterogeneous preferences",
-        "year": 2026,
-        "venue": "Preprint",
-        "arxivId": "2609.17847",
-        "url": "https://arxiv.org/abs/2609.17847",
-        "pubType": "preprint",
-        "authorPosition": "middle",
-        "paperWeight": 0.28,
-        "nodes_contributed": [],
-        "added": "2026-09-21T12:52:48.697Z"
-      },
-      {
-        "id": "kim2026personagrambridgingpersonasproduct",
-        "title": "Personagram: Bridging personas and product design for creative ideation with multimodal LLMs",
-        "year": 2026,
-        "venue": "Preprint",
-        "arxivId": "2602.06197",
-        "url": "https://arxiv.org/abs/2602.06197",
-        "abstractOnly": false,
-        "pubType": "preprint",
-        "authorPosition": "middle",
-        "paperWeight": 0.28,
-        "extraction_source": "full-text",
-        "added": "2026-05-27T04:14:30.163Z",
-        "nodes_contributed": [
-          "persona_design",
-          "ai_persona_gen",
-          "design_speculation",
-          "user_need_inference",
-          "feature_extraction",
-          "census_grounding",
-          "ideation_workflow",
-          "persona_exploration",
-          "multimodal_llm_ideation"
-        ]
-      },
-      {
         "id": "hong2026deconstructingtastehumancenteredai",
         "title": "Deconstructing taste: Toward a human-centered AI framework for modeling consumer aesthetic perceptions",
         "year": 2026,
@@ -194,10 +194,10 @@
       },
       {
         "id": "chong2026wowaidesign",
-        "title": "Novel or surprising? Toward generating wowing designs with stable diffusion",
+        "title": "Novel or surprising? Towards generating wowing designs with stable diffusion",
         "year": 2026,
         "venue": "Proceedings of the ASME 2026 International Design Engineering Technical Conferences & Computers and Information in Engineering Conference (IDETC/CIE 2026)",
-        "url": null,
+        "url": "https://doi.org/10.1115/detc2026-193160",
         "abstractOnly": false,
         "pubType": "conf-full",
         "authorPosition": "middle",
@@ -214,7 +214,8 @@
           "creative_divergence",
           "concept_generation",
           "emotional_response"
-        ]
+        ],
+        "doi": "10.1115/detc2026-193160"
       },
       {
         "id": "zhang2026surpriseaidesign",

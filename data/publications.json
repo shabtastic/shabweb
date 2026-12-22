@@ -1,5 +1,55 @@
 [
   {
+    "id": "kim2026personagrambridgingpersonasproduct",
+    "title": "Personagram: Bridging personas and product design for creative ideation with multimodal LLMs",
+    "authors": [
+      "Taewook Kim",
+      "Matthew K. Hong",
+      "Yan-Ying Chen",
+      "Jonathan Q. Li",
+      "Monica P Van",
+      "Shabnam Hakimi",
+      "Matthew Kay",
+      "Matthew Klenk"
+    ],
+    "year": 2027,
+    "venue": "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI '27)",
+    "arxivId": "2602.06197",
+    "url": "https://arxiv.org/abs/2602.06197",
+    "pubType": "conf-full",
+    "authorPosition": "middle",
+    "paperWeight": 0.2,
+    "keywords": [
+      "manual",
+      "selected"
+    ],
+    "part_of": "generative-design"
+  },
+  {
+    "id": "Mohan2026learning",
+    "title": "Learning heterogeneous preferences",
+    "authors": [
+      "Mohan, S.",
+      "Hong, M.",
+      "Shu, D.",
+      "Fransen, A.",
+      "Hakimi, Shabnam",
+      "Klenk, M."
+    ],
+    "year": 2027,
+    "venue": "Human-AI Collaboration: Partnership, Complementarity and Shared Agency Workshop at AAAI 2027",
+    "arxivId": "2609.17847",
+    "url": "https://arxiv.org/abs/2609.17847",
+    "pubType": "conf-workshop",
+    "authorPosition": "middle",
+    "paperWeight": 0.2,
+    "keywords": [
+      "manual",
+      "selected"
+    ],
+    "part_of": "pref-predict"
+  },
+  {
     "id": "paredes2026unstuck",
     "title": "Unstuck - Ubiquitous just-in-time interventions to unleash creativity and sustain wellbeing of creative professionals",
     "authors": [
@@ -136,55 +186,6 @@
     "part_of": "neurofore-econ"
   },
   {
-    "id": "Mohan2026learning",
-    "title": "Learning heterogeneous preferences",
-    "authors": [
-      "Mohan, S.",
-      "Hong, M.",
-      "Shu, D.",
-      "Fransen, A.",
-      "Hakimi, Shabnam",
-      "Klenk, M."
-    ],
-    "year": 2026,
-    "venue": "Preprint",
-    "arxivId": "2609.17847",
-    "url": "https://arxiv.org/abs/2609.17847",
-    "pubType": "preprint",
-    "authorPosition": "middle",
-    "paperWeight": 0.28,
-    "keywords": [
-      "manual",
-      "selected"
-    ],
-    "part_of": "pref-predict"
-  },
-  {
-    "id": "kim2026personagrambridgingpersonasproduct",
-    "title": "Personagram: Bridging personas and product design for creative ideation with multimodal LLMs",
-    "authors": [
-      "Taewook Kim",
-      "Matthew K. Hong",
-      "Yan-Ying Chen",
-      "Jonathan Q. Li",
-      "Monica P Van",
-      "Shabnam Hakimi",
-      "Matthew Kay",
-      "Matthew Klenk"
-    ],
-    "year": 2026,
-    "venue": "Preprint",
-    "arxivId": "2602.06197",
-    "url": "https://arxiv.org/abs/2602.06197",
-    "pubType": "preprint",
-    "authorPosition": "middle",
-    "paperWeight": 0.28,
-    "keywords": [
-      "selected"
-    ],
-    "part_of": "generative-design"
-  },
-  {
     "id": "hong2026deconstructingtastehumancenteredai",
     "title": "Deconstructing taste: Toward a human-centered AI framework for modeling consumer aesthetic perceptions",
     "authors": [
@@ -212,7 +213,7 @@
   },
   {
     "id": "chong2026wowaidesign",
-    "title": "Novel or surprising? Toward generating wowing designs with stable diffusion",
+    "title": "Novel or surprising? Towards generating wowing designs with stable diffusion",
     "authors": [
       "Chong, Leah",
       "Hong, Matthew K.",
@@ -223,7 +224,8 @@
     ],
     "year": 2026,
     "venue": "Proceedings of the ASME 2026 International Design Engineering Technical Conferences & Computers and Information in Engineering Conference (IDETC/CIE 2026)",
-    "url": null,
+    "doi": "10.1115/detc2026-193160",
+    "url": "https://doi.org/10.1115/detc2026-193160",
     "pubType": "conf-full",
     "authorPosition": "middle",
     "paperWeight": 0.2,
